@@ -64,7 +64,11 @@ Tenho interesse em:
 
 ## 📌 Projetos em Destaque
 
-### 🚫 NoScroll
+### 📝 Livro: Do Zero à Produção: Engenharia de LLMs — uma jornada de 20 capítulos: do conceito à produção enterprise
+
+É um guia progressivo que leva o leitor dos fundamentos matemáticos da inteligência artificial até a engenharia de produção de grandes modelos de linguagem (LLMs) em escala enterprise — com **código executável em cada capítulo**.
+
+### 🚫 NoScroll (pausado)
 
 Aplicativo de produtividade que ajuda o usuário a reduzir distrações digitais, melhorar o foco e criar hábitos saudáveis utilizando recursos inteligentes.
 
